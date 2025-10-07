@@ -1,0 +1,8 @@
+package com.banco.exceptions;
+
+
+public class SaldoInsuficienteException extends Exception {
+    public SaldoInsuficienteException(String message) {
+        super("Saldo insuficiente: " + message);
+    }
+}
